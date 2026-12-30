@@ -1,0 +1,4 @@
+# MCP 文件服务依赖
+# 注意：mcp 2.x 起 FastMCP 更名为 MCPServer（from mcp.server.mcpserver import MCPServer），
+# 代码已按 2.x 编写。不要降级到 <2，否则需改回 mcp.server.fastmcp.FastMCP。
+mcp[cli]>=2.0.0
